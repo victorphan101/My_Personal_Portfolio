@@ -8,7 +8,7 @@ const Data = () => {
         <h3 className="home__subtitle">Business Analyst
           <br/> Software Engineer
         </h3>
-        <p className="home__description">I analyze data and make strategic and operational business decisions for different organizations  and web developer in Orange County, California.</p>
+        <p className="home__description">I analyze data and make strategic and operational business decisions for different organizations in Orange County, California.</p>
     
         <a href="#contact" className="button button--flex">
         Reach out to me!
