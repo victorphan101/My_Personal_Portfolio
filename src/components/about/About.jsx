@@ -1,7 +1,7 @@
 import React from 'react'
 import "./about.css"
-import AboutImg from "../../assets/about.jpg"
-import Resume from "../../assets/Resume-Victor-Phan.pdf"
+import AboutImg from "../../assets/Victor-Phan-SLO.jpg"
+import Resume from "../../assets/Resume-Victor-Phan-Analytics.pdf"
 import Info from './Info'
 
 const About = () => {
@@ -17,7 +17,7 @@ const About = () => {
                 <Info/>
 
                 <p className="about__description">
-                    Fullstack Developer, I have experience building applications and websites from various frameworks and environments
+                     Analyst and Fullstack Developer, I have experience building applications and websites from various frameworks and environments
                 </p>
                 <a download="" href={Resume} className="button button--flex">Download Resume
                 <svg
