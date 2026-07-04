@@ -1,0 +1,76 @@
+{
+  "frontend": [
+    {
+      "name": "Python",
+      "level": "Advanced"
+    },
+    {
+      "name": "SQL",
+      "level": "Advanced"
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Advanced"
+    },
+    {
+      "name": "Java",
+      "level": "Advanced"
+    },
+    {
+      "name": "HTML/CSS",
+      "level": "Advanced"
+    },
+    {
+      "name": "JavaScript",
+      "level": "Advanced"
+    },
+    {
+      "name": "R",
+      "level": "Intermediate"
+    }
+  ],
+  "backend": [
+    {
+      "name": "PowerBI",
+      "level": "Advanced"
+    },
+    {
+      "name": "Tableau",
+      "level": "Advanced"
+    },
+    {
+      "name": "PowerQuery",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Microsoft Excel",
+      "level": "Advanced"
+    },
+    {
+      "name": "Looker",
+      "level": "Intermediate"
+    }
+  ],
+  "other": [
+    {
+      "name": "Microsoft Azure",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Google Workspace",
+      "level": "Advanced"
+    },
+    {
+      "name": "Figma",
+      "level": "Advanced"
+    },
+    {
+      "name": "LaTeX",
+      "level": "Advanced"
+    },
+    {
+      "name": "RStudio",
+      "level": "Advanced"
+    }
+  ]
+}
