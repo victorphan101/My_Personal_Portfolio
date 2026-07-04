@@ -2,7 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
-import TVSA from './pages/work/TVSA/TVSA';
+import PortfolioItem from './pages/work/PortfolioItem/PortfolioItem';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import reportWebVitals from './reportWebVitals';
 
@@ -12,7 +12,7 @@ root.render(
   <BrowserRouter>
     <Routes>
       <Route path='/' element={<App />}></Route>
-      <Route path='/tvsa' element={<TVSA />}></Route>
+      <Route path='/portfolio/:slug' element={<PortfolioItem />}></Route>
     </Routes>
   </BrowserRouter>
 );
