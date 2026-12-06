@@ -5,8 +5,8 @@ const Info = () => {
     <div className="about__info grid">
         <div className="about__box">
             <i className="bx bx-award about__icon"></i>
-            <h3 className="about__title">Experience</h3>
-            <span className="about__subtitle">Current MSBA Student and Recent Software Engineering Graduate</span>
+            <h3 className="about__title">Education</h3>
+            <span className="about__subtitle">MSBA @ UC Irvine · B.S. Software Engineering, Cal Poly SLO</span>
         </div>
 
         <div className="about__box">
@@ -17,8 +17,8 @@ const Info = () => {
 
         <div className="about__box">
             <i className='bx bx-list-check about__icon'></i>
-            <h3 className="about__title">Interest</h3>
-            <span className="about__subtitle">Social Services Applications, Data Analytics, Sports Management</span>
+            <h3 className="about__title">Interests</h3>
+            <span className="about__subtitle">Sports Business, Data Analytics, Community Tech</span>
         </div>
     </div>
     )

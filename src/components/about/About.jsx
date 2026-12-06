@@ -3,23 +3,26 @@ import "./about.css"
 import AboutImg from "../../assets/Victor-Phan-SLO.jpg"
 import Resume from "../../assets/Resume-Victor-Phan-Analytics.pdf"
 import Info from './Info'
+import { InView } from '../motion-primitives'
 
 const About = () => {
   return (
     <section className="about section" id="about">
         <h2 className="section__title">About Me</h2>
-        <span className="section__subtitle">My Introduction</span>
+        <span className="section__subtitle">The short version</span>
 
-        <div className="about__container container grid">
-            <img src={AboutImg} alt="" className="about__img" />
+        <InView className="about__container container grid">
+            <img src={AboutImg} alt="Victor Phan" className="about__img" />
 
             <div className="about__data">
                 <Info/>
 
                 <p className="about__description">
-                     Analyst and Fullstack Developer, I have experience building applications and websites from various frameworks and environments
+                    I’m Victor, also known as PrimeTime: a Cal Poly Software Engineering grad finishing my MSBA at UC Irvine.
+                    I’ve built full-stack apps and LLM tools, analyzed data for Havenhub and Meta, and now sell season
+                    memberships as a founding Account Executive for the Los Angeles Thunder. Pick a side below to go deeper.
                 </p>
-                <a download="" href={Resume} className="button button--flex">Download Resume
+                <a download="Victor-Phan-Resume.pdf" href={Resume} className="button button--flex">Download Resume
                 <svg
                 className="button__icon"
                 xmlns="http://www.w3.org/2000/svg"
@@ -47,7 +50,7 @@ const About = () => {
               </svg>
                 </a>
             </div>
-        </div>
+        </InView>
     </section>
   )
 }

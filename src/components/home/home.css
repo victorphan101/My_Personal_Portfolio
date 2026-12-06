@@ -32,29 +32,30 @@
 }
 
 .home__title{
-    display: inline;
+    display: block;
+    white-space: nowrap;
     font-size: var(--big-font-size);
     margin-bottom: var(--mb-0-25);
 }
 
-.home__title:hover span{
-    display: none;
+.home__last{
+    display: inline-block;
+    position: relative;
 }
 
-.home__title:hover:after{
-    transition: smooth 1s;
-    animation-duration: 1s;
-    animation-name: slidein;
-    content:"PrimeTime";
+.home__last-word{
+    display: inline-block;
 }
 
-@keyframes slidein{
-    from{
-        margin-left:-5%;
-    }
-    to{
-        margin-left:0%;
-    }
+.home__role{
+    color: var(--title-color);
+    font-weight: var(--font-medium);
+}
+
+.home__actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 .home__subtitle{

@@ -1,0 +1,60 @@
+.mp-inline {
+  display: inline-block;
+  white-space: pre;
+}
+
+.mp-line {
+  display: block;
+}
+
+.mp-text-loop {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.mp-text-loop__item {
+  display: inline-block;
+}
+
+.mp-group-item {
+  min-width: 0;
+}
+
+.mp-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.mp-bg-host {
+  position: relative;
+}
+
+.mp-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background-color: var(--title-color);
+}
+
+.mp-bg-content {
+  position: relative;
+  z-index: 1;
+  display: inherit;
+  align-items: inherit;
+  gap: inherit;
+}
+
+.mp-spotlight {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.06) 45%, transparent 70%);
+  filter: blur(18px);
+  transition: opacity 0.25s ease;
+  z-index: 0;
+}
+
+.mp-magnetic {
+  display: inline-block;
+}

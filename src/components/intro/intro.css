@@ -1,0 +1,89 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-modal) + 10);
+  display: grid;
+  place-items: center;
+  background-color: var(--container-color);
+  color: var(--title-color);
+  transition: background-color 0.45s ease, color 0.45s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.intro--dark {
+  background-color: var(--title-color);
+  color: var(--container-color);
+}
+
+.intro__stage {
+  display: grid;
+  justify-items: center;
+  row-gap: 1.5rem;
+}
+
+.intro__monogram {
+  width: min(320px, 70vw);
+  height: auto;
+  overflow: visible;
+}
+
+.intro__monogram text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 120px;
+  font-weight: 600;
+  fill: var(--title-color);
+  stroke: var(--title-color);
+  stroke-width: 1.5px;
+  stroke-dasharray: 420;
+}
+
+.intro__word {
+  display: flex;
+  font-size: clamp(3rem, 11vw, 7.5rem);
+  font-weight: var(--font-semi-bold);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: inherit;
+}
+
+.intro__letter {
+  display: inline-block;
+}
+
+.intro__clock {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  row-gap: 0.25rem;
+}
+
+.intro__clock-label {
+  font-size: var(--tiny-font-size);
+  letter-spacing: 0.3em;
+  opacity: 0.6;
+}
+
+.intro__clock-value {
+  display: inline-block;
+  font-size: 1.75rem;
+  font-weight: var(--font-medium);
+  font-variant-numeric: tabular-nums;
+}
+
+.intro__flash {
+  position: absolute;
+  inset: 0;
+  background-color: #fff;
+  pointer-events: none;
+}
+
+.intro__skip {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--smaller-font-size);
+  opacity: 0.5;
+  white-space: nowrap;
+}
