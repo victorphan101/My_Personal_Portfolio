@@ -1,0 +1,13 @@
+.sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(to top, #dbf0fe, #8fc4f5);
+}
+
+.sky__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

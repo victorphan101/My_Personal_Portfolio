@@ -5,6 +5,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { AnimatePresence, LayoutGroup, MotionConfig, motion } from 'motion/react';
 import Header from './components/header/Header';
 import Footer from './components/footer/Footer';
+import CloudSky from './components/sky/CloudSky';
 import Intro, { shouldPlayIntro } from './components/intro/Intro';
 import { IntroContext } from './components/intro/IntroContext';
 import HomePage from './pages/HomePage';
@@ -51,6 +52,7 @@ function App() {
   return (
     <MotionConfig reducedMotion="user">
       <IntroContext.Provider value={introDone}>
+        <CloudSky />
         <LayoutGroup>
           <AnimatePresence>{!introDone && <Intro key="intro" onDone={finishIntro} />}</AnimatePresence>
 

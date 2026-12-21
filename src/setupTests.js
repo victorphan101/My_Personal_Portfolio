@@ -25,3 +25,5 @@ window.matchMedia =
     removeEventListener() {},
   }));
 window.scrollTo = () => {};
+// No WebGL in jsdom: the sky background falls back to its CSS gradient.
+HTMLCanvasElement.prototype.getContext = () => null;

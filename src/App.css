@@ -10,10 +10,10 @@
   --sat: 0%;
   --title-color: hsl(var(--hue), var(--sat), 20%);
   --title-color-dark: hsl(var(--hue), var(--sat), 0%);
-  --text-color: hsl(var(--hue), var(--sat), 46%);
+  --text-color: hsl(var(--hue), var(--sat), 30%);
   --body-color: hsl(var(--hue), var(--sat), 98%);
   --container-color: #fff;
-  --text-color-light: hsl(var(--hue), var(--sat), 60%);
+  --text-color-light: hsl(var(--hue), var(--sat), 34%);
 
   --body-font: 'Poppins', sans-serif;
 

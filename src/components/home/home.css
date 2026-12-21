@@ -189,6 +189,8 @@
 
     .home__data{
         grid-column: 1/4;
+        width: 100%;
+        max-width: 450px;
     }
 
     .home__img{
